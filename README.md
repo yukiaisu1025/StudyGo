@@ -6,6 +6,8 @@
 - ブラウザ版（いつも最新版）：https://yukiaisu1025.github.io/StudyGo.app/
 - Android 版（APK）：StudyGo.app リポジトリの `apk` ブランチ
 - Windows 版（exe）：StudyGo.app リポジトリの `windows` ブランチ
+- Mac 版（zip）：StudyGo.app リポジトリの `mac` ブランチ
+- Linux 版（AppImage・deb・rpm・tar.xz）：StudyGo.app リポジトリの `linux` ブランチ
 
 ## ファイル
 
@@ -20,10 +22,10 @@ img/shots/          アプリの画面（ゲストで実際に動かして撮っ
 
 サーバーはいりません。`index.html` をブラウザで開くだけで見られます。
 
-## 新しい APK・exe を出すとき
+## 新しい版を出すとき
 
 `index.html` の中の次の場所を、新しい版に合わせて書きかえます。
 
-- ダウンロードボタンのリンク（`StudyGo-<版>.apk`・`StudyGo-Setup-<版>.exe`）
+- ダウンロードボタンのリンク（`StudyGo-<版>.apk`・`StudyGo-Setup-<版>.exe`・`StudyGo-<版>-mac-….zip`・`StudyGo-<版>-linux-…`）
 - `ver ...` と書いてあるところ（ダウンロード欄・ダウンロードページ・フッター）
 - ファイルの確認用（SHA-256）
